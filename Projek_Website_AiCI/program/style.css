@@ -1,0 +1,138 @@
+body {
+    background-color: #E2EFF4;
+}
+
+/* navbar */
+nav {
+    background-color: #E2EFF4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.left-menu,
+.right-menu {
+    display: flex;
+    align-items: center; /* Agar menu dan logo terpusat vertikal */
+}
+
+.left-menu ul,
+.right-menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px; /* Jarak antar teks menu */
+}
+
+.left-menu ul li,
+.right-menu ul li {
+    margin-right: 20px;
+}
+
+.left-menu ul li:last-child,
+.right-menu ul li:last-child {
+    margin-right: 0;
+}
+
+.left-menu ul li a,
+.right-menu ul li a {
+    text-decoration: none;
+    color: #417f9e;
+    font-weight: bold;
+    padding: 5px 10px; /* Padding agar teks menu tidak terlalu dekat */
+}
+
+.logo {
+    text-align: center;
+    flex: 1; /* Mengatur logo agar memanfaatkan sisa ruang di tengah */
+}
+
+.logo img {
+    max-width: 100px;
+}
+/* end nav */
+
+/* content program */
+.program-section {
+    padding: 50px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.card {
+    margin-bottom: 30px;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); /* Bayangan saat normal */
+}
+
+.card:hover {
+    transform: scale(1.05); /* Memperbesar card saat hover */
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2); /* Bayangan saat hover */
+    background-color: #1476d7; /* Perubahan warna latar belakang saat hover */
+}
+
+.card-img-top {
+    width: 100%;
+    height: auto;
+}
+
+.card-title {
+    font-weight: bold;
+}
+/* end content */
+
+/* footer */
+footer {
+    background-color: #003B55;
+    color: #fff;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    text-align: center; /* Menengahkan isi setiap bagian */
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Menengahkan konten vertikal di bagian kiri */
+}
+
+.footer-left p {
+    margin-top: 5px; /* Menambah jarak antara logo dan alamat */
+}
+
+.footer-left img {
+    max-width: 100px;
+}
+
+.footer-right .social-media {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-right .social-media li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.footer-right .social-media li:last-child {
+    margin-right: 0;
+}
+
+.footer-right .social-media li img {
+    max-width: 30px;
+}
+

@@ -1,0 +1,193 @@
+-- phpMyAdmin SQL Dump
+-- version 5.2.1
+-- https://www.phpmyadmin.net/
+--
+-- Host: localhost:3306
+-- Waktu pembuatan: 06 Bulan Mei 2024 pada 05.24
+-- Versi server: 10.4.28-MariaDB
+-- Versi PHP: 8.0.28
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Database: `new_aici`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Struktur dari tabel `artikel`
+--
+
+CREATE TABLE `artikel` (
+  `id_artikel` int(11) NOT NULL,
+  `foto` varchar(100) NOT NULL,
+  `judul` varchar(100) NOT NULL,
+  `deskripsi` text NOT NULL,
+  `ulasan` text NOT NULL,
+  `poin_1` text NOT NULL,
+  `poin_2` text NOT NULL,
+  `poin_3` text NOT NULL,
+  `judul_1` varchar(200) NOT NULL,
+  `sub_judul_1.1` varchar(200) NOT NULL,
+  `isi_1.1` text NOT NULL,
+  `sub_judul_1.2` varchar(200) NOT NULL,
+  `isi_1.2` text NOT NULL,
+  `sub_judul_1.3` varchar(200) NOT NULL,
+  `isi_1.3` text NOT NULL,
+  `sub_judul_1.4` varchar(200) NOT NULL,
+  `isi_1.4` text NOT NULL,
+  `sub_judul_1.5` varchar(200) NOT NULL,
+  `isi_1.5` text NOT NULL,
+  `judul_2` varchar(200) NOT NULL,
+  `sub_judul_2.1` varchar(200) NOT NULL,
+  `isi_2.1` text NOT NULL,
+  `sub_judul_2.2` varchar(200) NOT NULL,
+  `isi_2.2` text NOT NULL,
+  `sub_judul_2.3` varchar(200) NOT NULL,
+  `isi_2.3` text NOT NULL,
+  `sub_judul_2.4` varchar(200) NOT NULL,
+  `isi_2.4` text NOT NULL,
+  `sub_judul_2.5` varchar(200) NOT NULL,
+  `isi_2.5` text NOT NULL,
+  `judul_3` varchar(200) NOT NULL,
+  `sub_judul_3.1` varchar(200) NOT NULL,
+  `isi_3.1` text NOT NULL,
+  `sub_judul_3.2` varchar(200) NOT NULL,
+  `isi_3.2` text NOT NULL,
+  `sub_judul_3.3` varchar(200) NOT NULL,
+  `isi_3.3` text NOT NULL,
+  `sub_judul_3.4` varchar(200) NOT NULL,
+  `isi_3.4` text NOT NULL,
+  `sub_judul_3.5` varchar(200) NOT NULL,
+  `isi_3.5` text NOT NULL,
+  `judul_4` varchar(200) NOT NULL,
+  `sub_judul_4.1` varchar(200) NOT NULL,
+  `isi_4.1` text NOT NULL,
+  `sub_judul_4.2` varchar(200) NOT NULL,
+  `isi_4.2` text NOT NULL,
+  `sub_judul_4.3` varchar(200) NOT NULL,
+  `isi_4.3` text NOT NULL,
+  `sub_judul_4.4` varchar(200) NOT NULL,
+  `isi_4.4` text NOT NULL,
+  `sub_judul_4.5` varchar(200) NOT NULL,
+  `isi_4.5` text NOT NULL,
+  `kesimpulan` text NOT NULL,
+  `tgl` date NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Struktur dari tabel `galeri`
+--
+
+CREATE TABLE `galeri` (
+  `id_galeri` int(11) NOT NULL,
+  `foto` varchar(100) NOT NULL,
+  `judul` varchar(50) NOT NULL,
+  `deskripsi` text NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data untuk tabel `galeri`
+--
+
+INSERT INTO `galeri` (`id_galeri`, `foto`, `judul`, `deskripsi`) VALUES
+(1, 'Grand-Launching-AiCI-3.jpg', 'Grand Launching AiCI', 'Grand launching AiCI dilakukan oleh dekan Fakultas MIPA Universitas Indonesia pada hari Kamis, 23 September 2021'),
+(2, 'AI-Class-2.jpg', 'AI Class', 'Pelatihan yang diselenggarakan secara regular untuk siswa-siswi SD / MI, SMP / MTs, SMA / MA / SMK'),
+(3, 'Kerjasama-dengan-SIT-Nurul-Fikri-3.png', 'Kerjasama dengan SIT Nurul Fikri', 'Penandatanganan naskah Kerjasama pengembangan pembelajaran AI dengan Yayasan SIT Nurul Fikri pada Senin, 29 November 2021'),
+(4, 'Workshop-Kemendikbud-3.jpg', 'Workshop Kemendikbud', 'Workshop yang diselenggarakan atas kerjasama AiCI dengan Direktorat Kemitraan dan Penyelarasan Dunia Usaha dan Dunia Industri'),
+(5, 'Workshop-Epson-1.jpg', 'Workshop Epson', 'Workshop yang diselenggarakan atas Kerjasama AiCI dengan PT Epson Indonesia yang bertujuan untuk memperkenalkan pembelajaran AI'),
+(6, 'Kegiatan-Pembukaan-MBKM.png', 'Kegiatan Pembukaan MBKM', 'Pembukaan Program Studi Independen Bersertifikat &quot;Internship Program For Indonesian Artificial Intellegence (AI) Talents&quot;');
+
+-- --------------------------------------------------------
+
+--
+-- Struktur dari tabel `tim`
+--
+
+CREATE TABLE `tim` (
+  `id_tim` int(11) NOT NULL,
+  `nama` varchar(50) NOT NULL,
+  `jabatan` varchar(50) NOT NULL,
+  `foto` varchar(100) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data untuk tabel `tim`
+--
+
+INSERT INTO `tim` (`id_tim`, `nama`, `jabatan`, `foto`) VALUES
+(1, 'Kiwi Aliwarga', 'Founder', 'kiwi.png'),
+(2, 'Baiq Hana Susanti', 'Direktur', 'Baiq Hana Susanti.jpg'),
+(3, 'Djati Handoko', 'Wakil Direktur', 'Djati Handoko.JPG'),
+(4, 'Citra Chairunnisa', 'Staff', 'Citra Chairunnisa.jpg'),
+(5, 'dery', 'Staff', 'dery.jpg'),
+(6, 'faisal', 'Staff', 'faisal.jpg'),
+(7, 'Rayfan', 'Staff', 'Rayfan.jpg'),
+(8, 'Hazmii', 'Staff', 'Hazmii.jpg'),
+(9, 'salma', 'Staff', 'salma.jpg'),
+(10, 'Ilu', 'Staff', 'Ilu.jpg'),
+(11, 'Prawito Prajitno', 'Tutor', 'Prawito Prajitno.jpg'),
+(12, 'Santoso Soekirno', 'Tutor', 'Santoso Soekirno.jpg'),
+(13, 'Surya Darma', 'Tutor', 'Surya Darma.jpg'),
+(14, 'Sastra Kusuma Wijaya', 'Tutor', 'Sastra Kusuma Wijaya.jpg'),
+(15, 'Mohammad Zdit Taqwa', 'Tutor', 'Mohammad Zdit Taqwa.jpg');
+
+--
+-- Indexes for dumped tables
+--
+
+--
+-- Indeks untuk tabel `artikel`
+--
+ALTER TABLE `artikel`
+  ADD PRIMARY KEY (`id_artikel`);
+
+--
+-- Indeks untuk tabel `galeri`
+--
+ALTER TABLE `galeri`
+  ADD PRIMARY KEY (`id_galeri`);
+
+--
+-- Indeks untuk tabel `tim`
+--
+ALTER TABLE `tim`
+  ADD PRIMARY KEY (`id_tim`);
+
+--
+-- AUTO_INCREMENT untuk tabel yang dibuang
+--
+
+--
+-- AUTO_INCREMENT untuk tabel `artikel`
+--
+ALTER TABLE `artikel`
+  MODIFY `id_artikel` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
+--
+-- AUTO_INCREMENT untuk tabel `galeri`
+--
+ALTER TABLE `galeri`
+  MODIFY `id_galeri` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+
+--
+-- AUTO_INCREMENT untuk tabel `tim`
+--
+ALTER TABLE `tim`
+  MODIFY `id_tim` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;

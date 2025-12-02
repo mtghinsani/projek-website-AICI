@@ -1,0 +1,326 @@
+body {
+    background-color: #E2EFF4;
+    margin: 0;
+    padding: 0;
+}
+
+/* navbar */
+nav {
+    background-color: #E2EFF4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.left-menu,
+.right-menu {
+    display: flex;
+    align-items: center; /* Agar menu dan logo terpusat vertikal */
+}
+
+.left-menu ul,
+.right-menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px; /* Jarak antar teks menu */
+}
+
+.left-menu ul li,
+.right-menu ul li {
+    margin-right: 20px;
+}
+
+.left-menu ul li:last-child,
+.right-menu ul li:last-child {
+    margin-right: 0;
+}
+
+.left-menu ul li a,
+.right-menu ul li a {
+    text-decoration: none;
+    color: #417f9e;
+    font-weight: bold;
+    padding: 5px 10px; /* Padding agar teks menu tidak terlalu dekat */
+}
+
+.logo {
+    text-align: center;
+    flex: 1; /* Mengatur logo agar memanfaatkan sisa ruang di tengah */
+}
+
+.logo img {
+    max-width: 100px;
+}
+/* end nav */
+
+/* section main */
+.main-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    background-image: url('assets/images/hero1.jpg'); /* Ganti 'background-image.jpg' dengan nama file gambar latar belakang Anda */
+    background-size: cover;
+    background-image: op;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative; /* Diperlukan untuk overlay */
+}
+
+.left-side {
+    width: 75%;
+}
+
+.right-side {
+    width: 15%;
+}
+
+.left-side h2 {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.left-side p {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.left-side button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.right-side img {
+    max-width: 100%;
+}
+/* end section main*/
+
+/* section program */
+.program-section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.program-cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap; /* Agar tidak pindah ke baris baru */
+}
+
+.program-card {
+    flex-grow: 1; /* Menyesuaikan lebar */
+    width: calc(33.33% - 20px); /* Lebar card - margin */
+    background-color: #fff;
+    padding: 20px;
+    margin-right: 20px; /* Margin kanan */
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.program-card:last-child {
+    margin-right: 0; /* Menghapus margin kanan pada card terakhir */
+}
+.program-card h3 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.program-card p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.detail-button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 30px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* end section */
+
+/* video section */
+.video-section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.video-container {
+    border-radius: 20px;
+    overflow: hidden; /* Agar video tidak terlihat di luar frame */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px; /* Menambahkan jarak di sekitar video */
+}
+
+.video-container iframe {
+    border: none;
+    border-radius: 20px; /* Memberikan tampilan rounded pada video */
+    width: 100%;
+}
+
+/* end section */
+
+/* section facilities */
+.facilities-section {
+    padding: 50px 0;
+    background-color: white;
+}
+
+.f_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.facilities-left {
+    width: 75%;
+}
+
+.facilities-right {
+    width: 25%;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.facilities-left p {
+    margin-bottom: 20px;
+}
+
+.detail-button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+/* end section */
+
+/* section artikel */
+.article-section {
+    padding: 50px 0;
+}
+
+.a_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.article-left, .article-right {
+    width: 45%;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.headline {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.summary {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.read-more {
+    font-style: italic; /* Membuat tulisan miring */
+    color: blue; /* Mengubah warna teks menjadi biru */
+    text-decoration: underline; /* Menggarisbawahi teks */
+    display: block; /* Menjadikan link sebagai blok agar dapat menempati baris baru */
+    margin-top: 10px; /* Menambahkan jarak dari bagian sebelumnya */
+}
+
+
+/* end section */
+
+/* footer */
+footer {
+    background-color: #003B55;
+    color: #fff;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    text-align: center; /* Menengahkan isi setiap bagian */
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Menengahkan konten vertikal di bagian kiri */
+}
+
+.footer-left p {
+    margin-top: 5px; /* Menambah jarak antara logo dan alamat */
+}
+
+.footer-left img {
+    max-width: 100px;
+}
+
+.footer-right .social-media {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-right .social-media li {
+    margin-right: 10px;
+    display: inline;
+    justify-content: center;
+}
+
+.footer-right .social-media li:last-child {
+    margin-right: 0;
+}
+
+.footer-right .social-media li a img {
+    width: 60px;
+}
+

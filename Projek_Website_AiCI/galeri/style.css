@@ -1,0 +1,135 @@
+body {
+    background-color: #E2EFF4;
+}
+
+/* navbar */
+nav {
+    background-color: #E2EFF4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.left-menu,
+.right-menu {
+    display: flex;
+    align-items: center; /* Agar menu dan logo terpusat vertikal */
+}
+
+.left-menu ul,
+.right-menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px; /* Jarak antar teks menu */
+}
+
+.left-menu ul li,
+.right-menu ul li {
+    margin-right: 20px;
+}
+
+.left-menu ul li:last-child,
+.right-menu ul li:last-child {
+    margin-right: 0;
+}
+
+.left-menu ul li a,
+.right-menu ul li a {
+    text-decoration: none;
+    color: #417f9e;
+    font-weight: bold;
+    padding: 5px 10px; /* Padding agar teks menu tidak terlalu dekat */
+}
+
+.logo {
+    text-align: center;
+    flex: 1; /* Mengatur logo agar memanfaatkan sisa ruang di tengah */
+}
+
+.logo img {
+    max-width: 100px;
+}
+/* end nav */
+
+/* content */
+.gallery-section {
+    padding-top: 70px; /* Tambahkan jarak di bagian atas galeri */
+    padding-bottom: 30px;
+}
+
+.gallery-title {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+/*end content */
+
+/* header */
+.gallery-header {
+    background-image: url('../assets/images/hero1.jpg');
+    background-size: cover;
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.header-title {
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 4px #0000ff;
+}
+/* end header */
+
+/* footer */
+footer {
+    background-color: #003B55;
+    color: #fff;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+    text-align: center; /* Menengahkan isi setiap bagian */
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Menengahkan konten vertikal di bagian kiri */
+}
+
+.footer-left p {
+    margin-top: 5px; /* Menambah jarak antara logo dan alamat */
+}
+
+.footer-left img {
+    max-width: 100px;
+}
+
+.footer-right .social-media {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-right .social-media li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.footer-right .social-media li:last-child {
+    margin-right: 0;
+}
+
+.footer-right .social-media li img {
+    max-width: 30px;
+}
