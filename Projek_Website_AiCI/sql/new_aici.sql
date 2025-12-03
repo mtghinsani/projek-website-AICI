@@ -2,10 +2,10 @@
 -- version 5.2.1
 -- https://www.phpmyadmin.net/
 --
--- Host: localhost:3306
--- Waktu pembuatan: 06 Bulan Mei 2024 pada 05.24
--- Versi server: 10.4.28-MariaDB
--- Versi PHP: 8.0.28
+-- Host: 127.0.0.1
+-- Generation Time: Dec 03, 2025 at 04:08 PM
+-- Server version: 10.4.32-MariaDB
+-- PHP Version: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -24,7 +24,7 @@ SET time_zone = "+00:00";
 -- --------------------------------------------------------
 
 --
--- Struktur dari tabel `artikel`
+-- Table structure for table `artikel`
 --
 
 CREATE TABLE `artikel` (
@@ -87,7 +87,7 @@ CREATE TABLE `artikel` (
 -- --------------------------------------------------------
 
 --
--- Struktur dari tabel `galeri`
+-- Table structure for table `galeri`
 --
 
 CREATE TABLE `galeri` (
@@ -98,7 +98,7 @@ CREATE TABLE `galeri` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
--- Dumping data untuk tabel `galeri`
+-- Dumping data for table `galeri`
 --
 
 INSERT INTO `galeri` (`id_galeri`, `foto`, `judul`, `deskripsi`) VALUES
@@ -112,7 +112,39 @@ INSERT INTO `galeri` (`id_galeri`, `foto`, `judul`, `deskripsi`) VALUES
 -- --------------------------------------------------------
 
 --
--- Struktur dari tabel `tim`
+-- Table structure for table `mitra`
+--
+
+CREATE TABLE `mitra` (
+  `id_mitra` int(11) NOT NULL,
+  `foto` varchar(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `mitra`
+--
+
+INSERT INTO `mitra` (`id_mitra`, `foto`) VALUES
+(1, '400-kominfo.png'),
+(2, '400-kemendikbud.png'),
+(3, '400-bahasa_kita.png'),
+(4, '400-emliku.png'),
+(5, '400-helber.png'),
+(6, '400-imajin.png'),
+(7, '400-jarvis.png'),
+(8, '400-nusa-aksara-teknologi.png'),
+(9, '400-pgri.png'),
+(10, '400-primeskills.png'),
+(11, '400-starchain.png'),
+(12, '400-tunas-muda-school.png'),
+(13, '400-ubtech.png'),
+(14, '400-uin-bandung.png'),
+(15, '400-widya.png');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `tim`
 --
 
 CREATE TABLE `tim` (
@@ -123,7 +155,7 @@ CREATE TABLE `tim` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
--- Dumping data untuk tabel `tim`
+-- Dumping data for table `tim`
 --
 
 INSERT INTO `tim` (`id_tim`, `nama`, `jabatan`, `foto`) VALUES
@@ -148,41 +180,53 @@ INSERT INTO `tim` (`id_tim`, `nama`, `jabatan`, `foto`) VALUES
 --
 
 --
--- Indeks untuk tabel `artikel`
+-- Indexes for table `artikel`
 --
 ALTER TABLE `artikel`
   ADD PRIMARY KEY (`id_artikel`);
 
 --
--- Indeks untuk tabel `galeri`
+-- Indexes for table `galeri`
 --
 ALTER TABLE `galeri`
   ADD PRIMARY KEY (`id_galeri`);
 
 --
--- Indeks untuk tabel `tim`
+-- Indexes for table `mitra`
+--
+ALTER TABLE `mitra`
+  ADD PRIMARY KEY (`id_mitra`);
+
+--
+-- Indexes for table `tim`
 --
 ALTER TABLE `tim`
   ADD PRIMARY KEY (`id_tim`);
 
 --
--- AUTO_INCREMENT untuk tabel yang dibuang
+-- AUTO_INCREMENT for dumped tables
 --
 
 --
--- AUTO_INCREMENT untuk tabel `artikel`
+-- AUTO_INCREMENT for table `artikel`
 --
 ALTER TABLE `artikel`
   MODIFY `id_artikel` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT untuk tabel `galeri`
+-- AUTO_INCREMENT for table `galeri`
 --
 ALTER TABLE `galeri`
   MODIFY `id_galeri` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
--- AUTO_INCREMENT untuk tabel `tim`
+-- AUTO_INCREMENT for table `mitra`
+--
+ALTER TABLE `mitra`
+  MODIFY `id_mitra` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
+
+--
+-- AUTO_INCREMENT for table `tim`
 --
 ALTER TABLE `tim`
   MODIFY `id_tim` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;

@@ -29,7 +29,7 @@ $image_tutor = query("SELECT * FROM tim WHERE jabatan = 'Tutor' ORDER BY id_tim 
     padding: 0 20px;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: center;   
 }
 
 .facilities-left {
