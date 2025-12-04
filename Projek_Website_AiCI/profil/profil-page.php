@@ -155,7 +155,7 @@ $image_tutor = query("SELECT * FROM tim WHERE jabatan = 'Tutor' ORDER BY id_tim 
                         <?php foreach($image as $img) {?>
                         <div class="swiper-slide">
                             <div class="card text-center">
-                                <img src="assets/images/<?php echo $img['image']?>" class="card-img-top img-fluid" alt="Person 1" style="width: 250px; height: 220px;">
+                                <img src="assets/images/<?php echo $img['foto']?>" class="card-img-top img-fluid" alt="Person 1" style="width: 250px; height: 220px;">
                                 <div class="card-body">
                                     <h6 class="card-title"><?php echo $img["nama"]; ?></h6>
                                     <p class="card-text"><?php echo $img["jabatan"]; ?></p>
@@ -182,7 +182,7 @@ $image_tutor = query("SELECT * FROM tim WHERE jabatan = 'Tutor' ORDER BY id_tim 
                         <?php foreach($image_tutor as $imgt) {?>
                         <div class="swiper-slide">
                             <div class="card text-center">
-                                <img src="assets/images/<?php echo $imgt['image']?>" class="card-img-top img-fluid" alt="Person 1" style="width: 250px; height: 220px;">
+                                <img src="assets/images/<?php echo $imgt['foto']?>" class="card-img-top img-fluid" alt="Person 1" style="width: 250px; height: 220px;">
                                 <div class="card-body">
                                     <h6 class="card-title"><?php echo $imgt["nama"]; ?></h6>
                                     <p class="card-text"><?php echo $imgt["jabatan"]; ?></p>
